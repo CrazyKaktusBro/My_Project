@@ -14,6 +14,4 @@
    HTML: https://github.com/CrazyKaktusBro/MAN_2026/
 
 
-   Site: 
-
-   https://crazykaktusbro.github.io/MAN_2026/index.html
+   Site: https://crazykaktusbro.github.io/MAN_2026/index.html
