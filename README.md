@@ -17,5 +17,3 @@
    Site: 
 
    https://crazykaktusbro.github.io/MAN_2026/index.html
-      
-   https://crazykaktusbro.github.io/MAN_2026/check.html
